@@ -22,12 +22,6 @@
   padding-bottom: clamp(3rem, 5vw, 4.5rem);
 }
 
-.hero__markers {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  padding-block: 0.6rem 0;
-}
-.hero__markers .marker { transform: translateX(-50%); }
 
 /* Texto a la izquierda, diagrama a la derecha: nunca se superponen */
 .hero__grid {
@@ -92,17 +86,6 @@
 }
 .hero__figure .frame { aspect-ratio: 8 / 9; }
 
-.side-note {
-  position: absolute;
-  left: calc(var(--gutter) * 0.35);
-  bottom: clamp(3rem, 6vw, 5rem);
-  writing-mode: vertical-rl;
-  transform: rotate(180deg);
-  font-family: var(--f-mono);
-  font-size: 0.75rem;
-  color: var(--c-faint);
-  letter-spacing: 0.02em;
-}
 
 /* --- Diagrama SVG -------------------------------------------------------- */
 
@@ -782,10 +765,8 @@
 @media (max-width: 900px) {
   :root { --fs-hero: clamp(2rem, 9.3vw, 5.25rem); }
   .hero { min-height: 0; }
-  .hero__markers { display: none; }
   .hero__grid { grid-template-columns: 1fr; gap: 3rem; padding-top: 2.5rem; }
   .hero__figure { justify-self: start; max-width: 560px; }
-  .side-note { display: none; }
   .trio { grid-template-columns: 1fr; }
   .trio__item + .trio__item { padding-left: 0; border-left: 0; border-top: 1px solid var(--c-line); }
   .trio__item { padding-bottom: 2rem; }

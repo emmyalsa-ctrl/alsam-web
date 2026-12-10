@@ -387,7 +387,7 @@
 .flow__ico svg { width: 18px; height: 18px; }
 .flow__txt { min-width: 0; display: grid; line-height: 1.2; }
 .flow__txt b { font-size: 12.5px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.flow__txt small { font-size: 10.5px; color: var(--c-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.flow__txt small { font-size: 12px; color: var(--c-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .flow__tick { position: relative; flex: none; margin-left: auto; width: 20px; height: 20px; border-radius: 50%; border: 1.5px solid var(--c-line-2); transition: background var(--t-fast), border-color var(--t-fast); }
 .flow__tick::after { content: ""; position: absolute; left: 5.5px; top: 2.5px; width: 5px; height: 9px; border-right: 2px solid var(--c-accent-ink); border-bottom: 2px solid var(--c-accent-ink); transform: rotate(45deg) scale(0); transition: transform 0.25s var(--ease-out); }
 .flow__out.is-done { border-color: rgba(255, 255, 255, 0.4); background: var(--c-bg-3); }
@@ -413,7 +413,7 @@
 .flow__gear { width: 30px; height: 30px; color: var(--c-accent-text); }
 .flow__hub.is-busy .flow__gear { animation: spin 1.2s linear infinite; }
 .flow__hub b { font-family: var(--f-display); font-stretch: var(--d-stretch); font-weight: 600; font-size: 17px; }
-.flow__hub small { font-family: var(--f-mono); font-size: 10px; color: var(--c-muted); }
+.flow__hub small { font-family: var(--f-mono); font-size: 12px; color: var(--c-muted); }
 .flow__hub.is-busy { border-color: var(--c-accent); }
 
 .feed { border-top: 1px solid var(--c-line-2); background: rgba(0, 0, 0, 0.45); }
@@ -432,7 +432,7 @@
 .feed__list { height: 122px; overflow: hidden; display: grid; align-content: start; gap: 0.3rem; padding: 0 1.1rem 0.8rem; }
 .feed__list li { display: flex; gap: 0.75rem; min-width: 0; font-size: 12px; color: var(--c-text); animation: feed-in 0.35s var(--ease-out); }
 .feed__list li span { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.feed__list time { flex: none; padding-top: 1px; font-family: var(--f-mono); font-size: 10.5px; color: var(--c-faint); }
+.feed__list time { flex: none; padding-top: 1px; font-family: var(--f-mono); font-size: 12px; color: var(--c-faint); }
 .feed__list .is-new b { color: var(--c-paper); }
 .feed__list .is-ok span { color: var(--c-ok); }
 .feed__list .feed__empty { color: var(--c-muted); }
@@ -483,13 +483,13 @@
   background:
     repeating-linear-gradient(45deg, transparent 0 14px, rgba(255, 255, 255, 0.018) 14px 15px);
 }
-.chat__day { align-self: center; padding: 0.2rem 0.75rem; border-radius: 999px; background: rgba(255, 255, 255, 0.07); font-size: 10.5px; color: var(--c-muted); }
-.chat__note { align-self: center; padding: 0.25rem 0.8rem; border: 1px dashed var(--c-line-2); border-radius: 999px; font-size: 10.5px; color: var(--c-muted); animation: msg-in 0.3s var(--ease-out); }
+.chat__day { align-self: center; padding: 0.2rem 0.75rem; border-radius: 999px; background: rgba(255, 255, 255, 0.07); font-size: 12px; color: var(--c-muted); }
+.chat__note { align-self: center; padding: 0.25rem 0.8rem; border: 1px dashed var(--c-line-2); border-radius: 999px; font-size: 12px; color: var(--c-muted); animation: msg-in 0.3s var(--ease-out); }
 .msg { position: relative; max-width: 80%; padding: 0.55rem 0.75rem 0.4rem; border-radius: 14px; font-size: 13px; line-height: 1.4; animation: msg-in 0.3s var(--ease-out); }
 .msg p + p, .msg ul + p { margin-top: 0.35rem; }
 .msg ul { display: grid; gap: 0.25rem; margin-top: 0.4rem; }
 .msg li { padding: 0.3rem 0.6rem; border-radius: 8px; background: rgba(255, 255, 255, 0.07); font-size: 12px; font-weight: 600; }
-.msg time { display: flex; justify-content: flex-end; align-items: center; gap: 0.3rem; margin-top: 0.15rem; font-size: 10px; color: var(--c-muted); }
+.msg time { display: flex; justify-content: flex-end; align-items: center; gap: 0.3rem; margin-top: 0.15rem; font-size: 12px; color: var(--c-muted); }
 .msg--bot { align-self: flex-start; background: var(--c-bg-3); border: 1px solid var(--c-line-2); border-bottom-left-radius: 4px; }
 .msg--user { align-self: flex-end; background: var(--c-second); color: #ffffff; border-bottom-right-radius: 4px; }
 .msg--user time { color: rgba(255, 255, 255, 0.75); }

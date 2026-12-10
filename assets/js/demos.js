@@ -313,7 +313,7 @@
       await wait(900);
       if (id !== session) return;
       typing.remove();
-      addBot({ a: "¡Hola! 👋 Soy el asistente virtual de Tu Empresa. ¿En qué te puedo ayudar?" });
+      addBot({ a: "¡Hola! Soy el asistente virtual de Tu Empresa. ¿En qué te puedo ayudar?" });
       busy = false;
     };
 
