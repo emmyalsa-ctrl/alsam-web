@@ -1,0 +1,63 @@
+/* ==========================================================================
+   ALSAM · Banner de cookies
+   ========================================================================== */
+
+.consent {
+  position: fixed;
+  z-index: 90;
+  left: var(--gutter);
+  right: var(--gutter);
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  max-width: 44rem;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  padding: 1.1rem 1.25rem;
+  background: rgba(15, 34, 56, 0.97);
+  border: 1px solid var(--c-line-2);
+  border-left: 3px solid var(--c-accent);
+  border-radius: 10px;
+  box-shadow: 0 24px 50px -20px rgba(0, 0, 0, 0.85);
+  color: var(--c-text);
+  font-size: 0.92rem;
+  line-height: 1.5;
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity var(--t-med) var(--ease-out), transform var(--t-med) var(--ease-out);
+}
+.consent.is-in { opacity: 1; transform: none; }
+.consent__text { flex: 1; min-width: 0; }
+.consent__title { margin-bottom: 0.2rem; font-weight: 600; color: var(--c-paper); }
+.consent a { color: var(--c-paper); border-bottom: 1px solid var(--c-accent); }
+.consent a:hover { color: var(--c-accent-text); }
+.consent__actions { display: flex; gap: 0.6rem; flex: none; }
+/* Aceptar y Rechazar con el mismo tamaño y peso visual */
+.consent__btn {
+  min-width: 7.5rem;
+  min-height: 44px;
+  padding: 0 1.1rem;
+  border: 1px solid var(--c-paper);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--c-paper);
+  transition: background var(--t-fast), color var(--t-fast);
+}
+.consent__btn:hover { background: var(--c-paper); color: var(--c-bg); }
+.consent__btn--accept { background: var(--c-paper); color: var(--c-bg); }
+.consent__btn--accept:hover { background: var(--c-accent); border-color: var(--c-accent); color: var(--c-accent-ink); }
+
+/* Enlace del pie que reabre el banner */
+.footer__link { font: inherit; color: var(--c-text); transition: color var(--t-fast); }
+.footer__link:hover { color: var(--c-accent-text); }
+
+@media (max-width: 640px) {
+  .consent { flex-direction: column; align-items: stretch; padding: 1rem; font-size: 0.88rem; }
+  .consent__actions .consent__btn { flex: 1; min-width: 0; }
+}
+
+/* Aviso de privacidad simplificado junto al formulario */
+.form__privacy { font-size: 0.85rem; line-height: 1.55; color: var(--c-muted); }
+.form__privacy a, .field--check label a { color: var(--c-paper); border-bottom: 1px solid var(--c-accent); }
+.form__privacy a:hover, .field--check label a:hover { color: var(--c-accent-text); }

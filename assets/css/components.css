@@ -15,7 +15,7 @@
   border-bottom: 1px solid transparent;
 }
 .site-header.is-scrolled {
-  background: rgba(10, 18, 32, 0.82);
+  background: rgba(10, 27, 47, 0.82);
   -webkit-backdrop-filter: blur(14px);
   backdrop-filter: blur(14px);
   border-bottom-color: var(--c-line);
@@ -28,17 +28,10 @@
   gap: 2rem;
 }
 
-.brand { display: inline-flex; align-items: center; gap: 0.7rem; color: var(--c-paper); }
-.brand__mark { width: 32px; height: 32px; }
-.brand__mark path { stroke: var(--c-bg); }
-.brand__mark rect + path + rect { fill: var(--c-accent); }
-.brand__word {
-  font-family: var(--f-display);
-  font-stretch: 125%;
-  font-weight: 800;
-  font-size: 1.2rem;
-  letter-spacing: 0.06em;
-}
+.brand { display: inline-flex; align-items: center; gap: 14px; color: var(--c-paper); }
+.brand__mark { width: 34px; height: 23px; }
+.brand__rule { width: 1px; height: 22px; background: var(--c-line-2); }
+.brand__word { width: 96px; height: 13px; }
 
 .nav { display: flex; align-items: center; gap: clamp(1.5rem, 3vw, 3.5rem); }
 .nav__list { display: flex; gap: clamp(1.1rem, 2vw, 2.25rem); }
@@ -111,16 +104,15 @@
   .nav__link {
     width: 100%;
     font-family: var(--f-display);
-    font-stretch: 62%;
-    font-weight: 800;
+    font-stretch: var(--d-stretch);
+    font-weight: 600;
     font-size: clamp(2.1rem, 9vw, 3.2rem);
-    text-transform: uppercase;
     line-height: 1;
     padding-block: 0.8rem;
     border-bottom: 1px solid var(--c-line);
     color: var(--c-paper);
   }
-  .nav__link[aria-current="true"] { color: var(--c-accent); }
+  .nav__link[aria-current="true"] { color: var(--c-accent-text); }
   .nav__link::after { display: none; }
   .nav { overflow-y: auto; }
   .nav__cta { justify-content: center; }
@@ -144,8 +136,8 @@
 .btn--lg { min-height: 64px; padding-inline: 2rem; }
 
 .btn--solid { background: var(--c-paper); color: var(--c-bg); }
-.btn--solid:hover { background: var(--c-accent); color: var(--c-accent-ink); }
-.btn--solid:active { transform: translateY(1px); }
+.btn--solid:hover { background: #ffffff; color: var(--c-bg); }
+.btn--solid:active { transform: scale(0.98); }
 .btn__box {
   width: 11px; height: 11px;
   border: 1.5px solid currentColor;
@@ -156,12 +148,12 @@
 /* Acción principal: naranja ALSAM */
 .btn--accent { background: var(--c-accent); color: var(--c-accent-ink); }
 .btn--accent:hover { background: var(--c-paper); color: var(--c-bg); }
-.btn--accent:active { transform: translateY(1px); }
+.btn--accent:active { transform: scale(0.98); }
 .btn--accent:hover .btn__box { background: currentColor; }
 
 .btn--outline { border: 1px solid var(--c-line-2); color: var(--c-paper); }
 .btn--outline:hover { border-color: var(--c-paper); }
-.btn__dot { width: 8px; height: 8px; background: var(--c-accent); }
+.btn__dot { width: 8px; height: 8px; background: currentColor; }
 
 .btn--link {
   min-height: 0;
@@ -175,7 +167,7 @@
   font-family: var(--f-mono);
   transition: transform var(--t-med) var(--ease-out);
 }
-.btn--link:hover { color: var(--c-accent); border-color: var(--c-accent); }
+.btn--link:hover { color: #ffffff; border-color: var(--c-accent); }
 .btn--link:hover::after { transform: translateX(4px); }
 
 .btn[disabled] { opacity: 0.55; cursor: progress; }
@@ -231,7 +223,7 @@
 .frame__corner--tl { top: 16px; left: 16px; border-top-width: 1.5px; border-left-width: 1.5px; }
 .frame__corner--tr { top: 16px; right: 16px; border-top-width: 1.5px; border-right-width: 1.5px; }
 .frame__corner--bl { bottom: 16px; left: 16px; border-bottom-width: 1.5px; border-left-width: 1.5px; }
-.frame__corner--br { bottom: 16px; right: 16px; border-bottom-width: 1.5px; border-right-width: 1.5px; border-color: var(--c-accent); }
+.frame__corner--br { bottom: 16px; right: 16px; border-bottom-width: 1.5px; border-right-width: 1.5px; }
 
 .figcap {
   display: grid;
@@ -259,7 +251,7 @@
   position: absolute;
   left: 0; top: 0.6em;
   width: 7px; height: 7px;
-  background: var(--c-accent);
+  background: var(--c-faint);
 }
 
 /* --- Formularios ---------------------------------------------------------- */
@@ -270,7 +262,7 @@
   font-size: var(--fs-mono);
   color: var(--c-muted);
 }
-.field .req { color: var(--c-accent); }
+.field .req { color: var(--c-accent-text); }
 .field .opt { color: var(--c-faint); }
 
 .field input[type="text"],

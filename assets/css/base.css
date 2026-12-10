@@ -76,14 +76,15 @@ main, .site-footer { position: relative; z-index: 1; }
 
 .display {
   font-family: var(--f-display);
-  font-stretch: 62%;
-  font-weight: 800;
+  font-stretch: var(--d-stretch);
+  font-weight: var(--d-weight);
   font-size: var(--fs-display);
-  line-height: 0.92;
-  letter-spacing: -0.01em;
-  text-transform: uppercase;
+  line-height: 1;
+  letter-spacing: -0.02em;
   color: var(--c-paper);
   text-wrap: balance;
+  overflow-wrap: normal;
+  hyphens: manual;
 }
 .display .dim { color: var(--c-faint); }
 
@@ -99,7 +100,7 @@ main, .site-footer { position: relative; z-index: 1; }
   font-family: var(--f-mono);
   font-size: var(--fs-mono);
   color: var(--c-muted);
-  letter-spacing: 0.02em;
+  letter-spacing: 0;
 }
 
 .inline-link {
@@ -107,7 +108,7 @@ main, .site-footer { position: relative; z-index: 1; }
   border-bottom: 1px solid var(--c-accent);
   transition: color var(--t-fast);
 }
-.inline-link:hover { color: var(--c-accent); }
+.inline-link:hover { color: var(--c-accent-text); }
 
 /* --- Accesibilidad -------------------------------------------------------- */
 
@@ -126,8 +127,8 @@ main, .site-footer { position: relative; z-index: 1; }
 
 .js [data-reveal] {
   opacity: 0;
-  transform: translateY(24px);
-  transition: opacity var(--t-slow) var(--ease-out), transform var(--t-slow) var(--ease-out);
+  transform: translateY(12px);
+  transition: opacity 600ms var(--ease-out), transform 600ms var(--ease-out);
   transition-delay: var(--d, 0ms);
 }
 .js [data-reveal].is-in { opacity: 1; transform: none; }
@@ -146,3 +147,6 @@ main, .site-footer { position: relative; z-index: 1; }
   .grid-lines { grid-template-columns: repeat(2, 1fr); }
   .grid-lines span:nth-child(3), .grid-lines span:nth-child(4) { display: none; }
 }
+
+/* Biblioteca de símbolos SVG (logo) */
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }

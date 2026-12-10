@@ -13,7 +13,7 @@
 .division__head > *, .next-steps li > *, .console__body li > * { min-width: 0; }
 
 .hero__title, .display, .division__name, .statement__text,
-.contact__title, .about__title { overflow-wrap: break-word; }
+.contact__title, .about__title { overflow-wrap: normal; }
 
 @media (max-width: 900px) {
   .hero__grid { grid-template-columns: minmax(0, 1fr); }
@@ -117,7 +117,7 @@
 
   /* Pie */
   .site-footer { padding-top: 2.5rem; }
-  .footer__word { font-size: 24vw; }
+  .footer__brand { grid-template-columns: 1fr; }
   .footer__bar { padding-block: 1.5rem; }
 
   /* Cabecera */

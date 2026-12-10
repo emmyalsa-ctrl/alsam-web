@@ -114,6 +114,9 @@
       empresa: form.elements.empresa.value.trim(),
       servicio: form.elements.servicio.options[form.elements.servicio.selectedIndex].text,
       mensaje: form.elements.mensaje.value.trim(),
+      telefono: form.elements.telefono ? form.elements.telefono.value.trim() : "",
+      // Registro del consentimiento informado (casilla obligatoria del formulario)
+      consentimiento: `Aceptó el Aviso de privacidad (versión del 18/11/2026) el ${new Date().toISOString()}`,
       _subject: "Nueva solicitud desde alsam (sitio web)"
     };
 

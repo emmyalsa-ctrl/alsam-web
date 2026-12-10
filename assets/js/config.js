@@ -25,6 +25,13 @@ window.ALSAM_CONFIG = Object.freeze({
    */
   whatsappNumber: "526143824529",
 
+  /**
+   * ID de medición de Google Analytics 4, p. ej. "G-ABC123XYZ".
+   * Vacío = no se usan cookies de análisis y el banner de cookies no aparece.
+   * Con un ID, Analytics solo se carga si la persona pulsa "Aceptar".
+   */
+  gaMeasurementId: "",
+
   /** Mensaje prellenado al abrir WhatsApp. */
   whatsappMessage: "Hola ALSAM, me gustaría conocer más sobre sus servicios."
 });

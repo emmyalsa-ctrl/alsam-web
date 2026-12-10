@@ -5,36 +5,43 @@
    ========================================================================== */
 
 :root {
-  /* Color: azul marino profundo + blanco frío + un solo acento azul eléctrico */
-  --c-bg:        #0a1220;
-  --c-bg-2:      #0f1a2d;
-  --c-bg-3:      #15233a;
-  --c-paper:     #eef3fa;
-  --c-text:      #dbe4f0;
-  --c-muted:     #8d9db5;
-  --c-faint:     #5f7088;
-  --c-line:      rgba(238, 243, 250, 0.10);
-  --c-line-2:    rgba(238, 243, 250, 0.20);
-  --c-accent:    #3d93ff;   /* Señal ALSAM */
-  --c-accent-ink:#06101f;
+  /* Color · paleta de marca ALSAM
+     #0A1B2F azul noche · #0B5FFF azul ALSAM · #F5F7FA blanco · #1F1F1F carbón */
+  --c-bg:        #0a1b2f;
+  --c-bg-2:      #0f2238;
+  --c-bg-3:      #152b45;
+  --c-deep:      #050f1c;
+  --c-charcoal:  #1f1f1f;
+  --c-paper:     #f5f7fa;
+  --c-text:      #d3dae4;
+  --c-muted:     #8f9bad;
+  --c-faint:     #62708a;
+  --c-line:      rgba(245, 247, 250, 0.10);
+  --c-line-2:    rgba(245, 247, 250, 0.18);
+  --c-accent:    #0b5fff;   /* Azul ALSAM */
+  --c-accent-rgb: 11, 95, 255;
+  --c-accent-ink:#f5f7fa;   /* Texto sobre el azul */
+  --c-accent-text:#6f9bff;  /* El azul como texto sobre fondo oscuro */
   --c-error:     #ff8f8f;
-  --c-ok:        #7ee0b0;
-  --c-good:      #3ddc84;   /* Estados correctos en las demos */
+  --c-ok:        #6fd3a3;
+  --c-good:      #4cc38a;   /* Estados correctos en las demos */
   --c-warn:      #f5b544;   /* Avisos en las demos */
 
   /* Superficies claras (sección Método): texto sobre fondo --c-paper */
-  --c-ink:       #0a1220;
+  --c-ink:       #0a1b2f;
   --c-ink-2:     #415068;
   --c-ink-3:     #5d6c82;
-  --c-ink-line:  rgba(10, 18, 32, 0.16);
+  --c-ink-line:  rgba(10, 27, 47, 0.16);
 
   /* Tipografía */
   --f-display: "Archivo", "Arial Narrow", system-ui, sans-serif;
   --f-body:    "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
   --f-mono:    "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
 
-  --fs-hero:    clamp(2.6rem, 5.2vw, 6rem);
-  --fs-display: clamp(2.6rem, 6vw, 6.25rem);
+  --fs-hero:    clamp(2.3rem, 4.2vw, 4.75rem);
+  --fs-display: clamp(2.1rem, 3.8vw, 4rem);
+  --d-stretch:  108%;   /* Archivo expandida, en eco con el logotipo */
+  --d-weight:   500;
   --fs-h3:      clamp(1.35rem, 1.6vw, 1.6rem);
   --fs-lead:    clamp(1.15rem, 1.5vw, 1.55rem);
   --fs-body:    1.0625rem;
