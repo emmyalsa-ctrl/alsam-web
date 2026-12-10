@@ -48,7 +48,9 @@
   font-size: var(--fs-mono);
   color: var(--c-muted);
 }
-.eyebrow::before { content: ""; width: 8px; height: 8px; background: var(--c-accent); }
+.eyebrow::before { content: ""; width: 12px; height: 9px; background: var(--c-second-text); clip-path: polygon(50% 0, 100% 100%, 76% 100%, 50% 42%, 24% 100%, 0 100%); }
+/* Firma de marca: la cima de la A (Λ) como marcador */
+.peak { display: inline-block; width: 12px; height: 9px; background: currentColor; clip-path: polygon(50% 0, 100% 100%, 76% 100%, 50% 42%, 24% 100%, 0 100%); }
 
 .hero__title {
   font-family: var(--f-display);
@@ -106,14 +108,14 @@
 
 .schema { width: 100%; height: 100%; }
 .schema text { font-family: var(--f-mono); }
-.schema__bg { fill: var(--c-bg-2); }
-.schema__dot { fill: rgba(245, 247, 250, 0.11); }
+.schema__bg { fill: var(--c-panel); }
+.schema__dot { fill: rgba(255, 255, 255, 0.11); }
 .schema__ruler { stroke: var(--c-line-2); stroke-width: 1; fill: none; }
 .schema__meta { font-size: 11px; fill: var(--c-faint); }
 .schema__label { font-size: 13px; fill: var(--c-paper); font-weight: 500; }
 
 .schema__circle { fill: none; stroke: var(--c-line); stroke-width: 1; }
-.schema__circle--dash { stroke-dasharray: 2 9; stroke: rgba(245, 247, 250, 0.28); }
+.schema__circle--dash { stroke-dasharray: 2 9; stroke: rgba(255, 255, 255, 0.28); }
 
 .schema__links use { fill: none; stroke: var(--c-line-2); stroke-width: 1; }
 .schema__flows use {
@@ -136,7 +138,7 @@
   stroke-width: 1;
   transition: stroke var(--t-fast), fill var(--t-fast);
 }
-.schema__idx { font-size: 11px; fill: var(--c-muted); }
+.schema__idx { font-size: 11px; fill: var(--c-second-text); }
 .schema .schema__name {
   font-family: var(--f-display);
   font-stretch: 100%;
@@ -188,22 +190,25 @@
   z-index: 1;
   overflow: hidden;
   border-block: 1px solid var(--c-line);
-  background: var(--c-bg);
-  padding-block: 1.15rem;
+  background: var(--c-bg-3);
+  padding-block: 1.25rem;
 }
 .ticker__track {
   display: flex;
   align-items: center;
-  gap: 2.5rem;
-  width: max-content;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem 2rem;
   font-family: var(--f-display);
   font-stretch: var(--d-stretch);
-  font-weight: 600;
-  font-size: clamp(1.4rem, 2.4vw, 2.2rem);
+  font-weight: 500;
+  font-size: clamp(1.25rem, 1.9vw, 1.75rem);
   color: var(--c-muted);
   white-space: nowrap;
 }
-.ticker__track i { width: 8px; height: 8px; border: 1px solid var(--c-faint); flex: none; }
+.ticker__track i { width: 12px; height: 9px; background: var(--c-second-text); flex: none; clip-path: polygon(50% 0, 100% 100%, 76% 100%, 50% 42%, 24% 100%, 0 100%); }
+.ticker__track .ticker__tag { font-family: var(--f-mono); font-size: 0.8rem; letter-spacing: 0.32em; color: var(--c-paper); }
+.ticker__track .ticker__tag b { color: var(--c-second-text); font-weight: 400; margin-inline: 0.6em; }
 
 /* ==========================================================================
    B · SOBRE ALSAM
@@ -274,7 +279,7 @@
   gap: 1.5rem;
   align-items: start;
 }
-.division__num { font-family: var(--f-mono); font-size: var(--fs-mono); color: var(--c-muted); padding-top: 0.55rem; }
+.division__num { font-family: var(--f-mono); font-size: var(--fs-mono); color: var(--c-second-text); padding-top: 0.55rem; }
 .division__name {
   font-family: var(--f-display);
   font-stretch: var(--d-stretch);
@@ -288,10 +293,11 @@
   display: inline-block;
   margin-top: 1.1rem;
   padding: 0.3rem 0.65rem;
-  border: 1px solid var(--c-line-2);
+  border: 1px solid rgba(var(--c-second-rgb), 0.9);
+  background: rgba(var(--c-second-rgb), 0.18);
   font-family: var(--f-mono);
   font-size: 0.72rem;
-  color: var(--c-text);
+  color: var(--c-paper);
 }
 
 .division__intro { grid-column: 3 / -1; display: grid; gap: 1.75rem; align-content: start; justify-items: start; }
@@ -307,7 +313,7 @@
   font-weight: 400;
   color: var(--c-muted);
 }
-.division__col--benefit { border-top-color: var(--c-muted); }
+.division__col--benefit { border-top-color: var(--c-second); }
 .division__col--benefit h4 { color: var(--c-text); }
 
 .plain-list { display: grid; gap: 0.7rem; }
@@ -335,10 +341,10 @@
   padding: 1.25rem 1.5rem 1.5rem;
   border-right: 1px solid var(--c-line-2);
   border-bottom: 1px solid var(--c-line-2);
-  background: var(--c-bg);
+  background: transparent;
   transition: background var(--t-med);
 }
-.why__item:hover { background: var(--c-bg-2); }
+.why__item:hover { background: var(--c-panel-2); }
 .why__item h3 {
   margin-top: auto;
   padding-top: 1.25rem;
@@ -356,7 +362,7 @@
   border: 1px solid var(--c-muted);
   transition: background var(--t-fast), border-color var(--t-fast);
 }
-.why__item:hover::after { background: var(--c-accent); border-color: var(--c-accent); }
+.why__item:hover::after { background: var(--c-second-text); border-color: var(--c-second-text); }
 
 .why__item--cta { background: var(--c-bg-2); justify-content: space-between; align-items: flex-start; gap: 1.5rem; }
 .why__item--cta::after { display: none; }
@@ -462,7 +468,7 @@
   font-size: 1rem;
   transition: background var(--t-fast), color var(--t-fast);
 }
-.qa summary:hover { color: var(--c-accent-text); }
+.qa summary:hover { color: var(--c-second-text); }
 .qa[open] summary::after { content: "−"; background: var(--c-paper); color: var(--c-bg); }
 .qa p {
   padding: 0 3.5rem 1.6rem 0;
@@ -493,7 +499,7 @@
   border-bottom: 1px solid var(--c-line);
   color: var(--c-text);
 }
-.next-steps span { font-family: var(--f-mono); font-size: var(--fs-mono); color: var(--c-accent-text); padding-top: 0.2rem; }
+.next-steps span { font-family: var(--f-mono); font-size: var(--fs-mono); color: var(--c-second-text); padding-top: 0.2rem; }
 
 .whatsapp { justify-self: start; }
 .whatsapp svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; }
@@ -503,7 +509,7 @@
   display: grid;
   gap: 1.1rem;
   padding: clamp(1.5rem, 3vw, 2.75rem);
-  background: rgba(15, 34, 56, 0.7);
+  background: var(--c-bg-2);
   border: 1px solid var(--c-line);
   position: relative;
 }
@@ -547,7 +553,7 @@
   letter-spacing: 0.32em;   /* Firma de marca: igual que en el logotipo */
   color: var(--c-muted);
 }
-.footer__tag span { margin-inline: 0.9em; color: var(--c-accent-text); }
+.footer__tag span { margin-inline: 0.9em; color: var(--c-second-text); }
 .footer__bar {
   display: flex;
   flex-wrap: wrap;
@@ -562,7 +568,7 @@
 }
 .footer__nav { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; }
 .footer__nav a, .footer__top { color: var(--c-text); transition: color var(--t-fast); }
-.footer__nav a:hover, .footer__top:hover { color: var(--c-accent-text); }
+.footer__nav a:hover, .footer__top:hover { color: var(--c-second-text); }
 
 /* ==========================================================================
    RESPONSIVE
@@ -609,7 +615,7 @@
   color: var(--c-text);
   transition: border-color var(--t-fast), color var(--t-fast);
 }
-.chips a:hover { border-color: var(--c-accent); color: var(--c-paper); }
+.chips a:hover { border-color: var(--c-second); background: rgba(var(--c-second-rgb), 0.25); color: var(--c-paper); }
 .about__statement { grid-row: 1; }
 .console {
   grid-column: 3 / -1;
@@ -635,7 +641,7 @@
 .console__body li > span:first-child { color: var(--c-muted); }
 .console__state { display: inline-flex; align-items: center; gap: 0.6rem; }
 .console__state::before { content: ""; width: 7px; height: 7px; background: var(--c-faint); flex: none; }
-.console__state--done::before { background: var(--c-muted); }
+.console__state--done::before { background: var(--c-second-text); }
 .console__state--live { color: var(--c-paper); }
 .console__state--live::before { background: var(--c-accent); }
 .console__note { padding: 0 1rem 1rem; font-size: 0.72rem; color: var(--c-faint); }
@@ -650,8 +656,8 @@
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(245, 247, 250, 0.13) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(245, 247, 250, 0.13) 1px, transparent 1px);
+    linear-gradient(rgba(255, 255, 255, 0.13) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.13) 1px, transparent 1px);
   background-size: 56px 56px;
   -webkit-mask-image: linear-gradient(90deg, transparent 10%, #000 85%);
   mask-image: linear-gradient(90deg, transparent 10%, #000 85%);
@@ -673,18 +679,19 @@
   max-width: 17ch;
   text-wrap: balance;
 }
-.statement__steps { border-top: 1px solid rgba(245, 247, 250, 0.3); }
+.statement__steps { border-top: 1px solid rgba(255, 255, 255, 0.3); }
 .statement__steps li {
   display: grid;
   grid-template-columns: 3rem 1fr;
   align-items: baseline;
   padding: 0.85rem 0;
-  border-bottom: 1px solid rgba(245, 247, 250, 0.3);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
 }
 .statement__steps li > span { font-family: var(--f-mono); font-size: var(--fs-mono); }
 .statement__steps strong { font-size: 1.15rem; font-weight: 600; margin-right: 0.6rem; }
 
 /* Preguntas: columna lateral con tarjeta de contacto */
+.faq { background: var(--c-bg-2); }
 .faq__side { align-self: start; position: sticky; top: calc(var(--header-h) + 1.5rem); }
 .faq__card {
   display: grid;
@@ -694,7 +701,7 @@
   padding: 1.5rem;
   background: var(--c-bg-2);
   border: 1px solid var(--c-line-2);
-  border-left: 3px solid var(--c-accent);
+  border-left: 3px solid var(--c-second);
 }
 .faq__card p {
   font-family: var(--f-display);
@@ -706,12 +713,12 @@
 }
 
 /* Por qué ALSAM: cuadrícula con jerarquía */
-.why { background: var(--c-bg-2); }
+.why { background: var(--c-panel); }
 .why__item:first-child {
   grid-column: span 2;
   min-height: 14rem;
-  background: var(--c-bg-3);
-  box-shadow: inset 0 1px 0 var(--c-line-2);
+  background: var(--c-panel-2);
+  box-shadow: inset 0 2px 0 var(--c-second);
 }
 .why__item:first-child h3 { font-size: clamp(1.8rem, 2.6vw, 2.6rem); max-width: 16ch; }
 .why__item:first-child p { font-size: 1.05rem; max-width: 34ch; }
@@ -724,6 +731,7 @@
   min-height: 0;
   padding: 2rem 1.5rem;
   background: var(--c-bg);
+  border-color: transparent;
 }
 
 @media (max-width: 1180px) {
@@ -802,4 +810,10 @@
   .form__submit .btn { width: 100%; justify-content: center; }
   .qa p { padding-right: 0; }
   .footer__bar { flex-direction: column; align-items: flex-start; }
+}
+
+/* Cinta: en celular solo el lema */
+@media (max-width: 760px) {
+  .ticker__track { justify-content: center; }
+  .ticker__track > :not(.ticker__tag) { display: none; }
 }

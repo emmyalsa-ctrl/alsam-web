@@ -14,7 +14,7 @@
   align-items: center;
   gap: 1rem 1.5rem;
   padding: 1.1rem 1.25rem;
-  background: rgba(15, 34, 56, 0.97);
+  background: rgba(18, 18, 18, 0.97);
   border: 1px solid var(--c-line-2);
   border-left: 3px solid var(--c-accent);
   border-radius: 10px;

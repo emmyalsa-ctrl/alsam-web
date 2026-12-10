@@ -6,7 +6,7 @@
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(10, 27, 47, 0.92);
+  background: rgba(5, 5, 5, 0.92);
   -webkit-backdrop-filter: blur(14px);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--c-line);
@@ -41,7 +41,7 @@
 .legal__body p + p, .legal__body p + ul, .legal__body ul + p, .legal__body p + .legal__table { margin-top: 0.85rem; }
 .legal__body ul { display: grid; gap: 0.45rem; margin-top: 0.5rem; }
 .legal__body ul li { position: relative; padding-left: 1.25rem; }
-.legal__body ul li::before { content: ""; position: absolute; left: 0; top: 0.68em; width: 6px; height: 6px; background: var(--c-accent); }
+.legal__body ul li::before { content: ""; position: absolute; left: 0; top: 0.68em; width: 6px; height: 6px; background: var(--c-second-text); }
 .legal__body strong { color: var(--c-paper); font-weight: 600; }
 .legal__body a { color: var(--c-paper); border-bottom: 1px solid var(--c-accent); }
 .legal__body a:hover { color: var(--c-accent-text); }
